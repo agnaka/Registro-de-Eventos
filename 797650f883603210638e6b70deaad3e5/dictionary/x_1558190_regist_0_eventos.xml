@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="63d698f883603210638e6b70deaad3f9" label="Eventos" max_length="40" name="x_1558190_regist_0_eventos" type="collection">
+        <element label="Fecha de Fin" max_length="40" name="fecha_de_fin" type="glide_date_time"/>
+        <element label="Lugares" max_length="40" name="lugares" type="integer"/>
+        <element label="Descripción" max_length="500" name="descripcion" type="string"/>
+        <element label="Link" max_length="1024" name="link" type="url"/>
+        <element display="true" label="Evento" max_length="100" name="evento" type="string"/>
+        <element label="Localización" max_length="32" name="localizacion" reference="cmn_location" type="reference"/>
+        <element calculation="(function calculatedFieldValue(current) {&#13;&#10;&#13;&#10;&#9;// Add your code here&#13;&#10;&#9;return '';  // return the calculated value&#13;&#10;&#13;&#10;})(current);" label="Fecha de Inicio" max_length="40" name="fecha_de_inicio" type="glide_date_time"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Número" max_length="40" name="number" type="string"/>
+        <index name="index">
+            <element name="localizacion"/>
+        </index>
+    </element>
+</database>

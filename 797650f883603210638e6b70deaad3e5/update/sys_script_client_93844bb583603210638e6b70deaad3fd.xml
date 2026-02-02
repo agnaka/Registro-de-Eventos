@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>fecha_de_inicio</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Fecha Inicio Futura</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+  if (isLoading || newValue === '') {
+    return;
+  }
+
+  var selectedDate = new Date(newValue);
+  var today = new Date();
+  today.setHours(23, 59, 59, 0); // zera o horário para comparar só a data
+
+  if (selectedDate <= today) {
+    // Mostra mensagem de erro no topo do formulário
+    // g_form.addInfoMessage('⚠️ A data deve ser futura (a partir de amanhã).');
+
+    // Limpa o campo
+    g_form.setValue('fecha_de_inicio', '');
+
+    // Opcional: destaca o campo com erro
+    g_form.showFieldMsg('fecha_de_inicio', 'Data inválida. Escolha uma data futura.', 'error');
+  } else {
+    // Limpa mensagens anteriores
+    g_form.clearMessages();
+    g_form.hideFieldMsg('fecha_de_inicio', true);
+  }
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-13 14:21:35</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>93844bb583603210638e6b70deaad3fd</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Fecha Inicio Futura</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Registro de Eventos" source="x_1558190_regist_0">797650f883603210638e6b70deaad3e5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Registro de Eventos">797650f883603210638e6b70deaad3e5</sys_scope>
+        <sys_update_name>sys_script_client_93844bb583603210638e6b70deaad3fd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-13 14:41:43</sys_updated_on>
+        <table>x_1558190_regist_0_eventos</table>
+        <type>onChange</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

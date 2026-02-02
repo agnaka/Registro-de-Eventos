@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>lugares</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-13 14:58:53</sys_created_on>
+        <sys_id>534d077183a03210638e6b70deaad3cb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>lugares</sys_name>
+        <sys_package display_value="Registro de Eventos" source="x_1558190_regist_0">797650f883603210638e6b70deaad3e5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Registro de Eventos">797650f883603210638e6b70deaad3e5</sys_scope>
+        <sys_update_name>sys_ui_policy_action_534d077183a03210638e6b70deaad3cb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-13 14:58:53</sys_updated_on>
+        <table>x_1558190_regist_0_eventos</table>
+        <ui_policy display_value="Campos obligatorios">1bec877183a03210638e6b70deaad37a</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>ignore</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=534d077183a03210638e6b70deaad3cb"/>
+</record_update>

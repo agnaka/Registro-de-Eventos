@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_process_flow">
+    <sys_process_flow action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1558190_regist_0_registro">state=1^EQ<item display_value="En análisis" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="1"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <description/>
+        <label>En Análisis</label>
+        <name>En_analisis</name>
+        <order>100</order>
+        <sys_class_name>sys_process_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-13 18:54:08</sys_created_on>
+        <sys_id>24f2c84683a43210638e6b70deaad3ab</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>En_analisis</sys_name>
+        <sys_package display_value="Registro de Eventos" source="x_1558190_regist_0">797650f883603210638e6b70deaad3e5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Registro de Eventos">797650f883603210638e6b70deaad3e5</sys_scope>
+        <sys_update_name>sys_process_flow_24f2c84683a43210638e6b70deaad3ab</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-13 18:54:08</sys_updated_on>
+        <table>x_1558190_regist_0_registro</table>
+    </sys_process_flow>
+</record_update>

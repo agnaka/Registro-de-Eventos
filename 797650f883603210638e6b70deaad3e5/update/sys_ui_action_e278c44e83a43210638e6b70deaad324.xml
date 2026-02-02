@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_action">
+    <sys_ui_action action="INSERT_OR_UPDATE">
+        <action_name>aprobado</action_name>
+        <active>true</active>
+        <client>false</client>
+        <client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+        <comments/>
+        <condition>current.state == 1;</condition>
+        <form_action>true</form_action>
+        <form_button>true</form_button>
+        <form_button_v2>false</form_button_v2>
+        <form_context_menu>false</form_context_menu>
+        <form_link>false</form_link>
+        <form_menu_button_v2>false</form_menu_button_v2>
+        <form_style>primary</form_style>
+        <format_for_configurable_workspace>false</format_for_configurable_workspace>
+        <hint/>
+        <isolate_script>true</isolate_script>
+        <list_action>false</list_action>
+        <list_banner_button>false</list_banner_button>
+        <list_button>false</list_button>
+        <list_choice>false</list_choice>
+        <list_context_menu>false</list_context_menu>
+        <list_link>false</list_link>
+        <list_save_with_form_button>false</list_save_with_form_button>
+        <list_style/>
+        <messages/>
+        <name>Aprobado</name>
+        <onclick>validarAprovacao()</onclick>
+        <order>100</order>
+        <script><![CDATA[current.setValue('state', '3');
+current.update();
+action.setRedirectURL(current);
+
+// function validarAprovacao() {
+//   var assigned = g_form.getValue('assigned_to');
+  
+//   // Nome da Ação que você definiu na UI Action (Ex: 'aprovar_responsavel')
+//   var aprobado = 'aprobado'; 
+
+//   // VALIDAÇÃO: Se o campo está vazio, bloqueia.
+//   if (!assigned) {
+//     g_form.showFieldMsg('assigned_to', 'Campo obrigatório. Selecione um responsável.', 'error');
+//     return false; // Mantém o usuário na tela
+//   }
+  
+//   // SE VALIDAÇÃO BEM-SUCEDIDA: Força a submissão e executa a parte Server-side.
+//   gsftSubmit(null, g_form.getFormElement(), aprobado);
+//   return false; // É crucial retornar false aqui para evitar submissão dupla.
+// }
+
+// // Executa apenas no servidor
+// if (typeof window === 'undefined') {
+//     // Só executa o server-side se a ação correta foi submetida.
+//     if (action.get=='aprobado') { // Melhor prática para garantir que o server-side só rode após o gsftSubmit
+//         current.setValue('state', '3');
+//         current.update();
+//         action.setRedirectURL(current);
+//     }
+// }
+
+]]></script>
+        <show_insert>false</show_insert>
+        <show_multiple_update>false</show_multiple_update>
+        <show_query>false</show_query>
+        <show_update>true</show_update>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-13 19:20:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e278c44e83a43210638e6b70deaad324</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_name>Aprobado</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Registro de Eventos" source="x_1558190_regist_0">797650f883603210638e6b70deaad3e5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Registro de Eventos">797650f883603210638e6b70deaad3e5</sys_scope>
+        <sys_update_name>sys_ui_action_e278c44e83a43210638e6b70deaad324</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-13 21:59:23</sys_updated_on>
+        <table>x_1558190_regist_0_registro</table>
+        <ui11_compatible>true</ui11_compatible>
+        <ui16_compatible>false</ui16_compatible>
+    </sys_ui_action>
+</record_update>
